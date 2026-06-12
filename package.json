@@ -1,0 +1,15 @@
+{
+  "name": "thalia-bday",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Feliz Cumpleanos Thalia - sitio interactivo con 3 mini-juegos",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
